@@ -1,6 +1,8 @@
 pixelflood-bouncer - Client for pixelflut server.
 
-Written in 2024 by makrohard 40733@gmail.com
+matrix2wall: written in 2024 by makrohard 410733@gmail.com @38c3
+flut_* : written in 2026 by makrohard 410733@gmail.com @40c3
+
 To the extent possible under law, the author(s) have dedicated all copyright
 and related and neighboring rights to this software to the public domain
 worldwide. This software is distributed without any warranty.
